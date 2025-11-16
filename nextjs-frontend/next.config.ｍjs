@@ -1,0 +1,9 @@
+// (Code mới trong next.config.mjs)
+
+// (Tùy chọn: Thêm dòng này để VS Code gợi ý code)
+/** @type {import('next').NextConfig} */
+const config = {
+  // ... (cấu hình của bạn)
+};
+
+export default config;
